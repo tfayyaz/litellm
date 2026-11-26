@@ -37,55 +37,85 @@ PUBLISHED_DBU_PER_MILLION: Final = {
     "databricks/system.ai.gpt-6-2-astra": ("114.286", "571.429", "142.857", "5.714"),
     "databricks/system.ai.gpt-6-2-sol": ("28.571", "142.857", "35.714", "1.429"),
     "databricks/databricks-claude-haiku-5-5": ("1.429", "7.143", "1.786", "0.143"),
+    "databricks/system.ai.claude-haiku-5-5": ("1.429", "7.143", "1.786", "0.143"),
     "databricks/databricks-claude-sonnet-5-5": ("28.571", "142.857", "35.714", "1.429"),
+    "databricks/system.ai.claude-sonnet-5-5": ("28.571", "142.857", "35.714", "1.429"),
     "databricks/databricks-gpt-6-1-sol": ("28.571", "142.857", "35.714", "1.429"),
     "databricks/databricks-gpt-6-1-terra": ("14.286", "71.429", "17.857", "0.714"),
+    "databricks/system.ai.gpt-6-1-terra": ("14.286", "71.429", "17.857", "0.714"),
     "databricks/databricks-gpt-6-astra": ("142.857", "714.286", "178.571", "14.286"),
+    "databricks/system.ai.gpt-6-astra": ("142.857", "714.286", "178.571", "14.286"),
     "databricks/databricks-gpt-6-luna": ("1.429", "7.143", "1.786", "0.143"),
     "databricks/databricks-gpt-6-sol": ("28.571", "142.857", "35.714", "2.857"),
     "databricks/databricks-claude-opus-5-5": ("57.143", "285.714", "71.429", "2.857"),
+    "databricks/system.ai.claude-opus-5-5": ("57.143", "285.714", "71.429", "2.857"),
     "databricks/databricks-claude-fable-5-1": ("142.858", "714.286", "178.572", "3.572"),
+    "databricks/system.ai.claude-fable-5-1": ("142.858", "714.286", "178.572", "3.572"),
     "databricks/databricks-claude-fable-5": ("142.858", "714.286", "178.572", "14.286"),
+    "databricks/system.ai.claude-fable-5": ("142.858", "714.286", "178.572", "14.286"),
     "databricks/databricks-claude-fable-5-2": ("114.286", "571.429", "142.857", "2.857"),
     "databricks/system.ai.claude-fable-5-2": ("114.286", "571.429", "142.857", "2.857"),
     "databricks/databricks-claude-opus-5": ("71.429", "357.143", "89.286", "7.143"),
+    "databricks/system.ai.claude-opus-5": ("71.429", "357.143", "89.286", "7.143"),
     "databricks/databricks-claude-opus-4-8": ("71.429", "357.143", "89.286", "7.143"),
+    "databricks/system.ai.claude-opus-4-8": ("71.429", "357.143", "89.286", "7.143"),
     "databricks/databricks-claude-opus-4-7": ("71.429", "357.143", "89.286", "7.143"),
+    "databricks/system.ai.claude-opus-4-7": ("71.429", "357.143", "89.286", "7.143"),
     "databricks/databricks-claude-opus-4-6": ("71.429", "357.143", "89.286", "7.143"),
+    "databricks/system.ai.claude-opus-4-6": ("71.429", "357.143", "89.286", "7.143"),
     "databricks/databricks-claude-opus-4-5": ("71.429", "357.143", "89.286", "7.143"),
+    "databricks/system.ai.claude-opus-4-5": ("71.429", "357.143", "89.286", "7.143"),
     "databricks/databricks-claude-opus-4-1": ("214.286", "1071.429", "267.857", "21.429"),
+    "databricks/system.ai.claude-opus-4-1": ("214.286", "1071.429", "267.857", "21.429"),
     "databricks/databricks-claude-opus-4": ("214.286", "1071.429", "267.857", "21.429"),
     "databricks/databricks-claude-sonnet-5": ("28.571", "142.857", "35.714", "2.857"),
+    "databricks/system.ai.claude-sonnet-5": ("28.571", "142.857", "35.714", "2.857"),
     "databricks/databricks-claude-sonnet-4-6": ("42.857", "214.286", "53.571", "4.286"),
+    "databricks/system.ai.claude-sonnet-4-6": ("42.857", "214.286", "53.571", "4.286"),
     "databricks/databricks-claude-sonnet-4-5": ("42.857", "214.286", "53.571", "4.286"),
+    "databricks/system.ai.claude-sonnet-4-5": ("42.857", "214.286", "53.571", "4.286"),
     "databricks/databricks-claude-sonnet-4-1": ("42.857", "214.286", "53.571", "4.286"),
     "databricks/databricks-claude-sonnet-4": ("42.857", "214.286", "53.571", "4.286"),
     "databricks/databricks-claude-3-7-sonnet": ("42.857", "214.286", "53.571", "4.286"),
     "databricks/databricks-claude-haiku-4-5": ("14.286", "71.429", "17.857", "1.429"),
+    "databricks/system.ai.claude-haiku-4-5": ("14.286", "71.429", "17.857", "1.429"),
     "databricks/databricks-gpt-5": ("17.857", "142.857", "17.857", "1.786"),
     "databricks/databricks-gpt-5-1": ("17.857", "142.857", "17.857", "1.786"),
+    "databricks/system.ai.gpt-5-1": ("17.857", "142.857", "17.857", "1.786"),
     "databricks/databricks-gpt-5-1-codex-max": ("17.857", "142.857", "17.857", "1.786"),
     "databricks/databricks-gpt-5-1-codex-mini": ("3.571", "28.571", "3.571", "0.357"),
     "databricks/databricks-gpt-5-mini": ("3.571", "28.571", "3.571", "0.357"),
     "databricks/databricks-gpt-5-nano": ("0.714", "5.714", "0.714", "0.071"),
     "databricks/databricks-gpt-5-2": ("25.000", "200.000", "25.000", "2.500"),
+    "databricks/system.ai.gpt-5-2": ("25.000", "200.000", "25.000", "2.500"),
     "databricks/databricks-gpt-5-2-codex": ("25.000", "200.000", "25.000", "2.500"),
     "databricks/databricks-gpt-5-3-codex": ("25.000", "200.000", "25.000", "2.500"),
     "databricks/databricks-gpt-5-6-sol": ("57.143", "285.714", "71.429", "5.714"),
+    "databricks/system.ai.gpt-5-6-sol": ("57.143", "285.714", "71.429", "5.714"),
     "databricks/databricks-gpt-5-6-terra": ("35.714", "214.286", "44.643", "3.571"),
+    "databricks/system.ai.gpt-5-6-terra": ("35.714", "214.286", "44.643", "3.571"),
     "databricks/databricks-gpt-5-6-luna": ("14.286", "85.714", "17.857", "1.429"),
+    "databricks/system.ai.gpt-5-6-luna": ("14.286", "85.714", "17.857", "1.429"),
     "databricks/databricks-gpt-5-5": ("71.429", "428.571", "71.429", "7.143"),
     "databricks/databricks-gpt-5-5-pro": ("428.571", "2571.429", "428.571", "428.571"),
     "databricks/databricks-gpt-5-4": ("35.714", "214.286", "35.714", "3.571"),
+    "databricks/system.ai.gpt-5-4": ("35.714", "214.286", "35.714", "3.571"),
     "databricks/databricks-gpt-5-4-mini": ("10.714", "64.286", "10.714", "1.071"),
+    "databricks/system.ai.gpt-5-4-mini": ("10.714", "64.286", "10.714", "1.071"),
     "databricks/databricks-gpt-5-4-nano": ("2.857", "17.857", "2.857", "0.286"),
+    "databricks/system.ai.gpt-5-4-nano": ("2.857", "17.857", "2.857", "0.286"),
     "databricks/databricks-gemini-3-6-flash": ("26.786", "133.929", "26.786", "2.679"),
     "databricks/databricks-gemini-3-5-flash": ("26.786", "160.714", "26.786", "2.679"),
+    "databricks/system.ai.gemini-3-5-flash": ("26.786", "160.714", "26.786", "2.679"),
     "databricks/databricks-gemini-3-5-flash-lite": ("5.357", "44.643", "5.357", "0.536"),
+    "databricks/system.ai.gemini-3-5-flash-lite": ("5.357", "44.643", "5.357", "0.536"),
     "databricks/databricks-gemini-3-1-pro": ("35.714", "214.286", "35.714", "3.571"),
+    "databricks/system.ai.gemini-3-1-pro": ("35.714", "214.286", "35.714", "3.571"),
     "databricks/databricks-gemini-3-pro": ("35.714", "214.286", "35.714", "3.571"),
     "databricks/databricks-gemini-3-flash": ("8.929", "53.571", "8.929", "0.893"),
+    "databricks/system.ai.gemini-3-flash": ("8.929", "53.571", "8.929", "0.893"),
     "databricks/databricks-gemini-3-1-flash-lite": ("4.464", "26.786", "4.464", "0.446"),
+    "databricks/system.ai.gemini-3-1-flash-lite": ("4.464", "26.786", "4.464", "0.446"),
     "databricks/databricks-gemini-2-5-pro": ("22.321", "178.571", "22.321", "2.232"),
     "databricks/databricks-gemini-2-5-flash": ("5.357", "44.643", "5.357", "0.536"),
     "databricks/system.ai.gemini-4-hydrogen": ("26.786", "133.929", "33.482", "1.339"),
@@ -94,12 +124,18 @@ PUBLISHED_DBU_PER_MILLION: Final = {
     "databricks/databricks-deepseek-v4-pro-0813": ("18.857", "56.571", "18.857", "1.886"),
     "databricks/databricks-glm-5-2": ("20.000", "62.857", "20.000", "3.714"),
     "databricks/databricks-glm-5-3": ("20.000", "62.857", "20.000", "3.714"),
+    "databricks/system.ai.glm-5-3": ("20.000", "62.857", "20.000", "3.714"),
     "databricks/databricks-glm-5-3-flash": ("2.143", "7.143", "2.143", "0.429"),
+    "databricks/system.ai.glm-5-3-flash": ("2.143", "7.143", "2.143", "0.429"),
     "databricks/databricks-inkling": ("14.286", "57.857", "14.286", "2.429"),
     "databricks/databricks-grok-4-6": ("35.714", "107.143", "35.714", "8.929"),
+    "databricks/system.ai.grok-4-6": ("35.714", "107.143", "35.714", "8.929"),
     "databricks/databricks-qwen35-122b-a10b": ("3.143", "31.429", "3.143", "3.143"),
+    "databricks/system.ai.qwen35-122b-a10b": ("3.143", "31.429", "3.143", "3.143"),
     "databricks/databricks-qwen3-next-80b-a3b-instruct": ("2.143", "17.143", "2.143", "2.143"),
+    "databricks/system.ai.qwen3-next-80b-a3b-instruct": ("2.143", "17.143", "2.143", "2.143"),
     "databricks/databricks-qwen3-embedding-0-6b": ("0.286", "0", "0.286", "0.286"),
+    "databricks/system.ai.qwen3-embedding-0-6b": ("0.286", "0", "0.286", "0.286"),
 }
 PROMOTIONAL_DISCOUNT: Final = 0.80
 PROMOTION_EXPIRES: Final = "2027-01-31"
@@ -312,3 +348,53 @@ def test_every_databricks_priority_row_prices_every_standard_rate_at_the_priorit
     for key, row in priority_rows.items():
         missing = sorted(f for f in row if _is_standard_rate_key(f) and f"{f}_priority" not in row)
         assert not missing, f"{key} bills these at the standard rate on priority requests: {missing}"
+
+
+UNITY_GATEWAY_PREFIX: Final = "databricks/system.ai."
+SERVING_ENDPOINT_PREFIX: Final = "databricks/databricks-"
+# Unity Gateway rows that carry their own published prices instead of copying the serving endpoint's.
+UNITY_GATEWAY_ROWS_PRICED_ON_THEIR_OWN: Final = frozenset(
+    {
+        "databricks/system.ai.claude-fable-5-2",
+        "databricks/system.ai.deepseek-v4-flash-0731",
+        "databricks/system.ai.kimi-k3",
+    }
+)
+
+
+def _serving_endpoint_name(model: str) -> str:
+    return SERVING_ENDPOINT_PREFIX + model.removeprefix(UNITY_GATEWAY_PREFIX)
+
+
+@pytest.mark.parametrize("prices", (MAIN_PRICES, BACKUP_PRICES))
+def test_every_unity_gateway_row_copies_its_serving_endpoint_row(prices: Path) -> None:
+    cost_map: Final = json.loads(prices.read_text())
+    copies: Final = [
+        key
+        for key in cost_map
+        if key.startswith(UNITY_GATEWAY_PREFIX)
+        and _serving_endpoint_name(key) in cost_map
+        and key not in UNITY_GATEWAY_ROWS_PRICED_ON_THEIR_OWN
+    ]
+
+    assert len(copies) >= 49
+    drifted: Final = [key for key in copies if cost_map[key] != cost_map[_serving_endpoint_name(key)]]
+    assert not drifted, f"these Unity Gateway rows no longer match their serving endpoint row: {drifted}"
+
+
+@pytest.mark.parametrize(
+    "model",
+    (
+        "databricks/system.ai.claude-haiku-5-5",
+        "databricks/system.ai.gpt-5-4",
+        "databricks/system.ai.gemini-3-5-flash",
+        "databricks/system.ai.bge-large-en",
+    ),
+)
+def test_unity_gateway_names_bill_like_their_serving_endpoint(local_model_cost_map: None, model: str) -> None:
+    usage: Final = Usage(prompt_tokens=1000, completion_tokens=100, total_tokens=1100)
+
+    gateway_cost: Final = cost_per_token(model=model, usage=usage)
+
+    assert gateway_cost == cost_per_token(model=_serving_endpoint_name(model), usage=usage)
+    assert gateway_cost[0] > 0
